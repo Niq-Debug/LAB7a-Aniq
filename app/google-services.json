@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "829079947840",
+    "project_id": "lab7anq",
+    "storage_bucket": "lab7anq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829079947840:android:ba7e2e340fe48372c02da5",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_aniq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVw8zYy34H3FjohJ1VgnhzpYV1dwvc9c4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
